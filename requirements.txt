@@ -1,0 +1,6 @@
+PyQt6
+pandas
+numpy
+ccxt
+TA-Lib
+tqdm
